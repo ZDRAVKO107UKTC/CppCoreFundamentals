@@ -19,7 +19,7 @@ This project is a demonstration of several core C++ concepts, including operator
 
 ## 🛠️ How to Run
 
-1. **Prerequisites**: Ensure you have a C++ compiler supporting **C++20** and **CMake 4.1+**.
+1. **Prerequisites**: Ensure you have a C++ compiler supporting **C++20** and **CMake 3.16+**.
 2. **Build**:
    ```bash
    mkdir cmake-build-debug
